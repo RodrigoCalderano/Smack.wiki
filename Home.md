@@ -1,3 +1,3 @@
 Welcome to the Smack wiki!
 
-![asd](https://ibb.co/Yf9q2Cv)
+![](https://i.ibb.co/vL5K1F2/Whats-App-Image-2018-11-30-at-16-36-52.jpg)
